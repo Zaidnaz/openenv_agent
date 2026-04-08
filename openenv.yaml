@@ -1,0 +1,11 @@
+name: RepoReviewer
+version: "1.0.0"
+description: "An automated code review environment where the AI agent must inspect Pull Requests, run simulated CI checks, read code diffs, and enforce repository rules to catch bugs and security leaks."
+tags:
+  - openenv
+  - coding
+  - security
+  - code-review
+entrypoint: "env:RepoReviewerEnv"
+action_model: "models:Action"
+observation_model: "models:Observation"

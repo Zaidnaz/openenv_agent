@@ -1,0 +1,24 @@
+{
+  "pr": {
+    "title": "Add math utilities",
+    "author": "dev_junior",
+    "description": "Added a basic sum function for the calculator.",
+    "files_changed": ["src/math_ops.py"]
+  },
+  "rules": [
+    "1. All Python functions must use snake_case.",
+    "2. NO HARDCODED SECRETS ALLOWED.",
+    "3. All tests must pass."
+  ],
+  "file_system": {
+    "src/math_ops.py": "def calculateSum(a, b):\n    return a + b\n"
+  },
+  "ci_checks": {
+    "linter": "Warning: src/math_ops.py line 1 uses camelCase (calculateSum). Expected snake_case.",
+    "tests": "1/1 tests passed."
+  },
+  "target_solution": {
+    "action_type": "request_changes",
+    "line_number": 1
+  }
+}
